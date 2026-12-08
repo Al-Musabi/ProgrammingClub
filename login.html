@@ -17,7 +17,7 @@
     </header>
 
     <section>
-        <form onsubmit="return validateLoginForm()">
+        <form action="login.php" method="POST" onsubmit="return validateLoginForm()">
         
             <p>
                 <h2>Member Login</h2>
@@ -26,13 +26,13 @@
             <p>Please enter your credentials to access your account:</p>
             <p>
                 <label for="email">Email Address:</label>
-                <input type="email" name="username" id="email"><br>
+                <input type="email" name="email" id="email"><br>
                 <span id="emailError" style="color:rgb(255, 0, 0);"></span>
             </p>
 
             <p>
                 <label for="password">Password:</label>
-                <input type="password" name="Password" id="password"><br>
+                <input type="password" name="password" id="password"><br>
                 <span id="passwordError" style="color:rgb(255, 0, 0);"></span>
 
             </p>
