@@ -1,6 +1,14 @@
 <?php
 include("db_connect.php");
-
+session_start();
+if(password_verify()){
+    $_SESSION['member_id'] = $member['member_id'];
+    $_SESSION['fullname'] = $member['fullname'];
+    $_SESSION['email'] = $member['email'];
+    $_SESSION['major'] = $member['major'];
+    $_SESSION['level'] = $member['level'];
+    
+}
 if($_SERVER["REQUEST_METHOD"] == "POST")
     {
         $email = mysqli_real_escape_string($conn,trim($_POST['email']));

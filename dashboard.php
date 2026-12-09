@@ -1,4 +1,19 @@
 <?php 
+session_start();
+if(!isset($_SESSION['email'])){
+    header("Location:login_1.php");
+    exit();
+}
+include 'db_connect.php';
+
+
+$fullname = $_SESSION['fullname'];
+$email = $_SESSION['email'];
+$major = $_SESSION['major'];
+$level = $_SESSION['level'];
+
+
+
 $page_title ="Dashboard Programming Club";
 $current_page = "dashboard";
 include 'header.php';
@@ -9,10 +24,10 @@ include 'header.php';
             <p>You have successfully logged into your club acoount. Here is your profile summary</p>
             <article>
                 <h3>Member Pofile Information :</h3>
-                <p><strong>Full Name:</strong> Ahmed Ali</p>
-                <p><strong>Email Address:</strong> Member@example.com</p>
-                <p><strong>Academic Major:</strong> Information Technology (IT)</p>
-                <p><strong>Academic Level:</strong> Level 3</p>
+                <p><strong>Full Name:</strong> <?php echo $fullname; ?></p>
+                <p><strong>Email Address:</strong> <?php echo $email; ?></p>
+                <p><strong>Academic Major:</strong> <?php echo $major; ?></p>
+                <p><strong>Academic Level:</strong> <?php echo $level; ?></p>
             </article>
         </section>
 
