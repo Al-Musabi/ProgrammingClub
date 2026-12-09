@@ -1,4 +1,8 @@
-
+<?php 
+$page_title ="Home Programming Club";
+$current_page = "index";
+include 'header.php';
+?>
     <main>
         <section>
             <h2>Welcome to web development course</h2>
@@ -19,3 +23,5 @@
         
     </main>
         
+
+<?php include 'footer.php';?>

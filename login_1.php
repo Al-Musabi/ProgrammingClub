@@ -1,3 +1,8 @@
+<?php
+$page_title ="Login Programming Club";
+$current_page = "login";
+include 'header.php';
+?>
 
 <main>
     
@@ -31,3 +36,4 @@
     
 </main>
     <script src="script.js"></script>
+<?php include 'footer.php';?>

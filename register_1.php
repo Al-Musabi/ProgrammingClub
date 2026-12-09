@@ -1,3 +1,9 @@
+<?php
+$page_title = "Register Programming Club";
+$current_page ="register";
+include 'header.php';
+?>
+
 <main>
     
     <section>
@@ -64,3 +70,5 @@
     </section>
 
 </main>
+
+<?php include 'footer.php';?>

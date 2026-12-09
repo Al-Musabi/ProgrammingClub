@@ -1,4 +1,8 @@
-
+<?php 
+$page_title ="Dashboard Programming Club";
+$current_page = "dashboard";
+include 'header.php';
+?>
     <main>
         <section>
             <h2>Welcome Back Member!,</h2>
@@ -57,3 +61,4 @@
             </form>
         </section>
     </main>
+<?php include 'footer.php' ?>
