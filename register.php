@@ -3,10 +3,9 @@ include 'db_connect.php';
 
 if($_SERVER['REQUEST_METHOD'] == 'POST')
     {
-        $fullName=mysqli_real_escape_string($conn,trim($_POST['fullname']));
+        $FullName=mysqli_real_escape_string($conn,trim($_POST['fullname']));
         $email =mysqli_real_escape_string($conn,trim($_POST['email']));
         $phone =mysqli_real_escape_string($conn,trim($_POST['phone']));
-        $password =mysqli_real_escape_string($conn,trim($_POST['password']));
         $password =$_POST['password'];
         $academic_major = mysqli_real_escape_string($conn,trim($_POST['major']));
         $academic_level = mysqli_real_escape_string($conn,trim($_POST['level']));
@@ -26,16 +25,16 @@ if($_SERVER['REQUEST_METHOD'] == 'POST')
             $hash_password = password_hash($password,PASSWORD_DEFAULT);
 
             $Sql_1 ="insert into members(fullname,email,password,phone,academic_major,academic_level) 
-            values('$fullName','$email','$hash_password','$phone','$academic_major','$academic_level')";
+            values('$FullName','$email','$hash_password','$phone','$academic_major','$academic_level')";
 
             if(mysqli_query($conn,$Sql_1))
                 {
                     echo "<script> alert('Insert New Member done sucessfully');
-                    window.location.href='login.html';
+                    window.location.href='login_1.php';
                     </script>";
                 }else{
                     echo "<script> alert('There is Wrong');
-                    window.location.href('register.html');
+                    window.location.href('register_1.php');
                     </script>";
                 }
             mysqli_close($conn);

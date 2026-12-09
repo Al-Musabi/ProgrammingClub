@@ -16,11 +16,11 @@
                 <?php if($current_page =="login" || $current_page =="index"){?>
                 <a href="register_1.php">Create New Account</a>
                 <?php }?>
-                <?php if($current_page =="Register" || $current_page =="index"){?>
+                <?php if($current_page =="register" || $current_page =="index"){?>
                 <a href="login_1.php">Login</a>
                 <?php }?>
                 <?php if($current_page == "dashboard"){?>
-                <a href="logout.php">Log out</a>
+                <a href="login_1.php">Log out</a>
                 <?php }?>
             </nav>
         </header>

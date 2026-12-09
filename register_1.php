@@ -12,7 +12,7 @@ include 'header.php';
         <form action="register.php" method="post" onsubmit="return validateLoginForm()" novalidate>
                 <p>
                 <label for="Full_Name">Full Name</label>
-                <input type="text" id="Full_Name" name="fullName" required>
+                <input type="text" id="Full_Name" name="fullname" required>
                 </p>
 
                 <p>

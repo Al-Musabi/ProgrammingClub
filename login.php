@@ -1,14 +1,6 @@
 <?php
 include("db_connect.php");
-session_start();
-if(password_verify()){
-    $_SESSION['member_id'] = $member['member_id'];
-    $_SESSION['fullname'] = $member['fullname'];
-    $_SESSION['email'] = $member['email'];
-    $_SESSION['major'] = $member['major'];
-    $_SESSION['level'] = $member['level'];
-    
-}
+
 if($_SERVER["REQUEST_METHOD"] == "POST")
     {
         $email = mysqli_real_escape_string($conn,trim($_POST['email']));
@@ -21,7 +13,12 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
             $member = mysqli_fetch_array($result);
             if(password_verify($Password,$member['password']))
             {
-                header("Location:dashboard.html");
+                session_start();
+                $_SESSION['fullname'] = $member['fullname'];
+                $_SESSION['email'] = $member['email'];
+                $_SESSION['major'] = $member['academic_major'];
+                $_SESSION['level'] = $member['academic_level'];
+                header("Location:dashboard.php");
                 exit();
             }
             else
