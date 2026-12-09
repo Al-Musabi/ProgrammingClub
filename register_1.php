@@ -1,12 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register Page</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<main>
+    
     <section>
         <h1>New Member Registeration Form</h1>
         <p>Please enter your basic information to contact</p>
@@ -70,9 +63,4 @@
         </form>
     </section>
 
-
-    <footer>
-        <p>All rights reserved to &copy; Programming Club 2026</p>
-    </footer>
-</body>
-</html>
+</main>

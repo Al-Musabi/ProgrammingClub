@@ -1,21 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Club Login</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
-    <header>
-        <h1>Beginer Programming Club</h1>
-            <nav class="reg">
-                <a href="index.html">Home Page</a>
-                <a href="register.html">Create New Account</a>
-            </nav>
-    </header>
-
+<main>
+    
     <section>
         <form action="login.php" method="POST" onsubmit="return validateLoginForm()">
         
@@ -43,11 +28,6 @@
 
         </form>
     </section>
-
-    <footer>
-        <p>All rights reserved &copy; Programming Club 2026</p>
-    </footer>
-
+    
+</main>
     <script src="script.js"></script>
-</body>
-</html>
