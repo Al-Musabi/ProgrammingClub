@@ -1,7 +1,7 @@
 <?php 
 session_start();
 if(!isset($_SESSION['email'])){
-    header("Location:login_1.php");
+    header("Location: login_1.php");
     exit();
 }
 include 'db_connect.php';
@@ -24,10 +24,10 @@ include 'header.php';
             <p>You have successfully logged into your club acoount. Here is your profile summary</p>
             <article>
                 <h3>Member Pofile Information :</h3>
-                <p><strong>Full Name:</strong> <?php echo $fullname; ?></p>
-                <p><strong>Email Address:</strong> <?php echo $email; ?></p>
-                <p><strong>Academic Major:</strong> <?php echo $major; ?></p>
-                <p><strong>Academic Level:</strong> <?php echo $level; ?></p>
+                <p><strong>Full Name:</strong> <?php echo htmlspecialchars($fullname, ENT_QUOTES, 'UTF-8'); ?></p>
+                <p><strong>Email Address:</strong> <?php echo htmlspecialchars($email, ENT_QUOTES, 'UTF-8'); ?></p>
+                <p><strong>Academic Major:</strong> <?php echo htmlspecialchars($major, ENT_QUOTES, 'UTF-8'); ?></p>
+                <p><strong>Academic Level:</strong> <?php echo htmlspecialchars($level, ENT_QUOTES, 'UTF-8'); ?></p>
             </article>
         </section>
 

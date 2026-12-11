@@ -28,7 +28,4 @@ function validateLoginForm()
         PasswordError.innerText = "Pleas Enter your Password";
         return false;
     }
-
-    window.location.href="index.html";
-    return false;
 }

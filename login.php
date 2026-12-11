@@ -1,4 +1,5 @@
 <?php
+session_start();
 include("db_connect.php");
 
 if($_SERVER["REQUEST_METHOD"] == "POST")
@@ -13,12 +14,13 @@ if($_SERVER["REQUEST_METHOD"] == "POST")
             $member = mysqli_fetch_array($result);
             if(password_verify($Password,$member['password']))
             {
-                session_start();
+                session_regenerate_id(true);
+                $_SESSION['member_id'] = $member['memberID'];
                 $_SESSION['fullname'] = $member['fullname'];
                 $_SESSION['email'] = $member['email'];
                 $_SESSION['major'] = $member['academic_major'];
                 $_SESSION['level'] = $member['academic_level'];
-                header("Location:dashboard.php");
+                header("Location: dashboard.php");
                 exit();
             }
             else

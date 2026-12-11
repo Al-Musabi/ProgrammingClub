@@ -1,4 +1,11 @@
 <?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+if (isset($_SESSION['email'])) {
+    header("Location: dashboard.php");
+    exit();
+}
 $page_title ="Login Programming Club";
 $current_page = "login";
 include 'header.php';
